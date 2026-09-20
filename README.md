@@ -5,14 +5,14 @@
 <h1 align="center">HifiMule</h1>
 
 <p align="center">
-  Sync your self-hosted music library to any portable player.
+  Play your self-hosted music library and sync it to any portable player.
 </p>
 
 ---
 
-HifiMule is a desktop application for Windows, macOS, and Linux that lets you sync your music from a self-hosted media server to a portable player — a DAP, an iPod running Rockbox, a USB player, or any mass-storage device.
+HifiMule is a desktop application for Windows, macOS, and Linux that lets you play music from a self-hosted media server and sync it to a portable player — including MTP devices, DAPs, iPods running Rockbox, and USB mass-storage players.
 
-Connect to your server, browse your library, pick what you want, and HifiMule takes care of the rest: it computes what's changed, downloads only the new files, and resumes where it left off if interrupted.
+Connect to your server to browse and play your library, or pick what you want to take with you. HifiMule computes what's changed, downloads only the new files, and resumes where it left off if interrupted.
 
 ## Supported media servers
 
@@ -21,9 +21,11 @@ Connect to your server, browse your library, pick what you want, and HifiMule ta
 
 ## Supported devices
 
-Any device that appears as a USB drive on your computer — including:
+HifiMule supports players connected through Media Transfer Protocol (MTP) as well as devices that appear as USB drives, including:
 
 - Digital audio players (DAPs)
+- MTP phones and portable players
+- Garmin smartwatches
 - iPods running [Rockbox](https://www.rockbox.org/)
 - USB sticks and SD card readers
 - Generic MP3 players
@@ -31,6 +33,9 @@ Any device that appears as a USB drive on your computer — including:
 ## Features
 
 - **Browse your library** — Navigate artists, albums, and collections directly from HifiMule
+- **Desktop playback** — Play tracks or complete albums with pause, resume, stop, Back, Next, and seek where supported
+- **Queue and previews** — Add, reorder, or remove upcoming tracks, and preview a track without losing your main listening session
+- **Background listening** — Keep listening after the window closes, use supported operating-system media controls, and quit explicitly when you're finished
 - **Selective sync** — Choose exactly what goes on your device, nothing more
 - **Delta transfers** — Only files that aren't already on your device are downloaded
 - **Resumable** — If a sync is interrupted, it picks up exactly where it left off
@@ -53,11 +58,21 @@ Any device that appears as a USB drive on your computer — including:
 
 ![Device settings modal](assets/device-settings-modal.png)
 
-![Device selection and managed folders](assets/device-selection-and-folders.png)
+![Sync starting state](assets/sync-running-state.png)
 
-![Basket ready to sync](assets/basket-ready-to-sync.png)
+### Play music and manage your queue
 
-![Sync starting state](assets/sync-starting-state.png)
+Start a track or a complete album from your library. The playback bar stays available while you browse, with transport controls, audio-output selection, and a seekable timeline when the source and format support it.
+
+![Playing an album from the library with the persistent playback bar](assets/start-playing-album.png)
+
+Preview a full track without replacing the album or queue you were already listening to, then return to your preserved session.
+
+![Previewing a track while preserving the main listening session](assets/preview-while-playing.png)
+
+Open the Playing view to reorder or remove upcoming tracks.
+
+![Managing upcoming tracks in the Playing view](assets/upcoming-plays.png)
 
 ## Installation
 
@@ -76,9 +91,8 @@ Run the installer, launch HifiMule from your applications, and follow the setup 
 1. **Open HifiMule** from your applications or system tray
 2. **Connect** — Enter your server address and credentials
 3. **Browse** — Navigate your music library
-4. **Add to basket** — Select the albums or tracks you want on your device
-5. **Plug in** your portable player
-6. **Sync** — HifiMule downloads only what's missing and skips the rest
+4. **Listen** — Play a track or album, add more music to the queue, or preview another track
+5. **Sync when you're ready** — Add music to the basket, plug in your portable player, and start the sync. HifiMule downloads only what's missing and skips the rest
 
 ## License
 
